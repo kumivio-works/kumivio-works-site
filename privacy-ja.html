@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="badge">World Blueprint Research Tool</p>
+  <h1>プライバシーポリシー</h1>
+  <p class="lead">施行日: 2026-11-29 · <a href="privacy.html">English</a> · <a href="index.html">ツールの説明</a> · <a href="terms-ja.html">利用規約</a></p>
+</header>
+<main>
+<h2>1. 運営者と利用者</h2>
+<p>「World Blueprint Research Tool」(以下「本ツール」) は、YouTube チャンネル「世界の設計図」を運営する KUMIVIO WORKS (以下「運営者」) が使う非公開の調査用ツールです。KUMIVIO WORKS は個人のクリエイターが使うブランド名で、法人ではありません。本ツールは運営者のパソコン上でのみ動作し、一般には提供していません。利用者は運営者だけで、運営者は本ポリシーと利用規約に同意したうえで本ツールを使います。</p>
+
+<h2>2. YouTube API サービスの利用</h2>
+<p>本ツールは <strong>YouTube API サービス</strong> (YouTube Data API v3) を使います。本ツールを通じて YouTube の機能を利用する場合は、<a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>に同意したものとみなされます。
+Google によるデータの取り扱いについては、<a href="http://www.google.com/policies/privacy">Google プライバシーポリシー</a> (http://www.google.com/policies/privacy) をご覧ください。</p>
+
+<h2>3. 取得・保存する情報</h2>
+<table>
+<tr><th>種類</th><th>内容</th></tr>
+<tr><td>公開動画の情報 (YouTube API データ)</td><td>決められた公開チャンネルの公開動画の動画 ID・チャンネル ID・タイトル・説明文・公開日時・長さ・公開統計 (再生数・高評価数・コメント数)。</td></tr>
+<tr><td>公開チャンネルの情報 (YouTube API データ)</td><td>チャンネル ID・ハンドル・チャンネルの説明文。</td></tr>
+<tr><td>利用者・視聴者の個人情報</td><td><strong>取得しません。</strong>OAuth を使わず、ログインを求めず、非公開データ・アカウントのデータ (認可データ) にアクセスせず、視聴者・コメント投稿者・閲覧者の情報を集めません。</td></tr>
+<tr><td>広告</td><td>本ツールとこれらのページで広告は表示せず、第三者による広告配信もありません。</td></tr>
+<tr><td>Cookie など</td><td>本ツールは Cookie・ウェブビーコン・アクセス解析を使いません。これらのページも Cookie を設定しません。ページは GitHub Pages で公開しており、GitHub が GitHub プライバシーステートメントに従って閲覧者の IP アドレスを記録することがあります。</td></tr>
+</table>
+
+<h2>4. 利用・処理・共有の方法</h2>
+<ul>
+<li>情報は、視聴者がどんな科学・工学のテーマに関心を持っているかを運営者が把握し、オリジナルの動画を企画するためだけに使います。他の投稿者の映像・台本・画像は再利用しません。</li>
+<li>情報は運営者のパソコン上のデータベースとファイルに保存し、そこで処理します。運営者の活動の内外を問わず、販売・貸与・公開・第三者への提供はしません。</li>
+<li><strong>外部の AI サービスは使いません。</strong>2026 年 11 月 28 日以降、YouTube API データを外部の AI サービスに送っていません。それ以前は、取得した公開情報を運営者が使う AI アシスタントサービス (OpenAI Codex・Anthropic Claude Code) で処理していました。運営者は両サービスのモデル改善の設定をオフにし、関連するローカルの会話記録の削除を進めています。各サービスがすでに受け取ったデータは、各社の規約に従って扱われます。</li>
+<li>計画中の分析 (5 節) は、ローカルの言語モデルを含め、運営者のパソコン上で行います。YouTube API データを外部のサービスに送りません。</li>
+</ul>
+
+<h2>5. 派生指標 (計画中・未実装)</h2>
+<p>運営者は、派生指標 (運営者独自のテーマのタグ、成績の指標、比較、傾向分析) を作る許可を YouTube に申請しています。<strong>これらは実装しておらず</strong>、許可が得られない限り実際の YouTube API データには適用しません。導入する場合は、次のとおりにします。</p>
+<ul>
+<li>運営者が算出した値には、すべて「運営者による算出値 (YouTube 提供の値ではありません)」と表示します。</li>
+<li>YouTube 公式の指標とカテゴリは元の名前のまま使い、置き換えません。</li>
+<li>変更の前に本ポリシーを更新します。</li>
+</ul>
+
+<h2>6. 保存期間と削除</h2>
+<ul>
+<li><strong>現在のルール:</strong> YouTube API データは、API から取り直さない限り、取得から 25 日で削除します (上限の 30 日に余裕をとった期限)。過去の統計は取得日時で削除します。写しや生成したファイルは、含まれるデータの取得日時を引き継ぎます。</li>
+<li>削除は独立した定期タスクで、毎日・ログオン時・起動時と、毎回の収集の前に実行します。パソコンの電源が切れている間は削除できず、期限を過ぎたデータは次の実行時に削除します。</li>
+<li><strong>許可が得られた場合:</strong> 公開統計 (再生数・高評価数・コメント数) と運営者の派生値は最長 36 か月保存することがあります。タイトル・チャンネル名・説明文などのデータは、引き続き 30 日以内に更新または削除します。</li>
+<li>API で取得できなくなった動画は、次の収集時に削除します。</li>
+<li>本ツールの利用をやめる場合は、YouTube API データをすべて削除します。</li>
+<li>チャンネルの所有者が自分のチャンネルの情報の早期削除を希望する場合は、8 節の連絡先にご連絡ください。7 日以内に削除します。</li>
+</ul>
+
+<h2>7. 安全管理</h2>
+<p>API キーはソースコードのリポジトリ外のローカル設定ファイルにだけ保存し、公開しません。YouTube API への通信はすべて HTTPS です。データベースは運営者のパソコン上でのみ動作し、接続の規則で同じパソコンからの接続だけを許可し、パスワードによる認証を行います。</p>
+<p>本ツールは誰の Google アカウントへのアクセスも求めないため、取り消すアクセス権はありません。参考として、アプリに許可したアクセスは Google のセキュリティ設定ページ
+<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a> で確認・取り消しできます。</p>
+
+<h2>8. お問い合わせ</h2>
+<p>本ポリシー・本ツールについてのご質問・苦情: KUMIVIO WORKS (「世界の設計図」を運営する個人) — <a href="mailto:kumivio.works@gmail.com">kumivio.works@gmail.com</a></p>
+
+<h2>9. 変更</h2>
+<p>本ポリシーを変更する場合は、新しい施行日とともにこのページに掲載します。</p>
+</main>
+<footer><p>このページは説明用のページです。本ツール自体は一般に公開していません。 · <a href="index.html">説明</a> · <a href="terms-ja.html">利用規約</a></p></footer>
+</body>
+</html>
