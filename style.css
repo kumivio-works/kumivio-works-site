@@ -16,3 +16,7 @@ table { border-collapse: collapse; width: 100%; font-size: .95rem; }
 th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
 th { background: var(--box); }
 footer { color: var(--muted); font-size: .85rem; padding: 24px 16px 40px; }
+/* Official "Developed with YouTube" logo: unmodified file, 100px high (minimum digital height on the YouTube brand site), with clear space around it */
+.yt-brand { margin: 16px 0; padding: 0; }
+.yt-brand a, .yt-brand img { display: inline-block; }
+.yt-brand img { height: 100px; width: auto; }
